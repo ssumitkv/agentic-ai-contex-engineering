@@ -1,0 +1,7 @@
+math-on-chat/backend/.env
+math-on-chat/backend/.venv/
+math-on-chat/backend/__pycache__/
+math-on-chat/backend/*.py[cod]
+math-on-chat/frontend/node_modules/
+math-on-chat/frontend/dist/
+.DS_Store
